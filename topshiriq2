@@ -1,0 +1,16 @@
+using System;
+
+public class Program
+{
+    public static void Main()
+    {
+        Console.Write("Birorta butun son kiriting: ");
+        int butunSon = int.Parse(Console.ReadLine());
+
+        // int turidagi sonni double turiga keltirish (explicit casting)
+        double haqiqiySon = (double)butunSon;
+
+        Console.WriteLine($"Butun (int) holatda 2 ga bo'lganda: {butunSon / 2}");
+        Console.WriteLine($"Haqiqiy (double) holatda 2 ga bo'lganda: {haqiqiySon / 2}");
+    }
+}
